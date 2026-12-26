@@ -5,12 +5,12 @@ This component implements the algorithmic definition and computational modeling 
 ## 📊 Visual Output
 
 The script renders an advanced diagnostic layout centered on the emerging radiation properties:
-* **Stochastic Bremsstrahlung Radiation Spectrum:** A high-resolution histogram displaying the energy distribution (\(E_\gamma\)) of emitted photons across 50,000 simulated electron trajectories. It demonstrates the linear probability decay characteristic of soft X-ray/gamma production under simplified Kramers' Law.
-* **Duane-Hunt Boundary Mapping:** A red dashed vertical reference line marking the absolute thermodynamic threshold (\(V_{\text{volts}}/1000\) keV) to validate that no non-physical high-energy photons bypass the conservation constraints.
+* **Stochastic Bremsstrahlung Radiation Spectrum:** A high-resolution histogram displaying the energy distribution $\(E_\gamma\)$ of emitted photons across 50,000 simulated electron trajectories. It demonstrates the linear probability decay characteristic of soft X-ray/gamma production under simplified Kramers' Law.
+* **Duane-Hunt Boundary Mapping:** A red dashed vertical reference line marking the absolute thermodynamic threshold $\(V_{\text{volts}}/1000$ keV) to validate that no non-physical high-energy photons bypass the conservation constraints.
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Computes full relativistic ballistic velocity profiles yielding a final Lorentz factor (\(\gamma\)) via input anode potentials. It uses a linear acceptance-rejection Monte Carlo sampling algorithm to model the discrete energy drops upon tungsten impact.
+* **Mathematical Foundations:** Computes full relativistic ballistic velocity profiles yielding a final Lorentz factor $\(\gamma\)$ via input anode potentials. It uses a linear acceptance-rejection Monte Carlo sampling algorithm to model the discrete energy drops upon tungsten impact.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Employs a fixed reproducible seed matrix (`seed(42)`) to evaluate large-scale stochastic tracking without computational variance across deployment runs.
 
